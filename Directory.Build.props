@@ -1,0 +1,7 @@
+<Project>
+  <!-- ビルド成果物(PDB)にローカルのパスを残さない -->
+  <PropertyGroup>
+    <PathMap>$(MSBuildThisFileDirectory)=/_/</PathMap>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+</Project>

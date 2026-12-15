@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.1.0.0</Version>
+    <Author>cybermomonga</Author>
+    <Name>DresserTidy</Name>
+    <Punchline>ミラージュドレッサーを整理：愛蔵品キャビネットへ移動・セット化</Punchline>
+    <Description>ミラージュドレッサー/鞄/アーマリーから愛蔵品キャビネットに入れられるものを移し、パーツの揃ったセットをまとめて幻影化(セット化)します。</Description>
+    <PackageProjectUrl>https://github.com/cybermomonga/DresserTidy</PackageProjectUrl>
+    <Tags>glamour;dresser;armoire</Tags>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>preview</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ECommons\ECommons\ECommons.csproj" />
+  </ItemGroup>
+</Project>
